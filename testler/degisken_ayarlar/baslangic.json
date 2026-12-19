@@ -1,0 +1,49 @@
+{
+  "ayarlar": {
+    "pil_esigi": 31,
+    "mobil_paket": 1,
+    "ilk_bekleme_sn": 3,
+    "en_fazla_bekleme_sn": 5
+  },
+  "roller": {
+    "MISAFIR": {
+      "en_fazla_ekipman": 1
+    }
+  },
+  "kullanicilar": [
+    {
+      "id": "k",
+      "ad": "Kullanıcı 01",
+      "rol": "MISAFIR"
+    }
+  ],
+  "ekipmanlar": [
+    {
+      "id": "d",
+      "ad": "Kart"
+    },
+    {
+      "id": "e",
+      "ad": "Sensör"
+    }
+  ],
+  "malzemeler": [
+    {
+      "id": "F",
+      "ad": "Filament",
+      "stok": 3
+    }
+  ],
+  "cihazlar": [
+    {
+      "id": "A",
+      "no": 12,
+      "ad": "İlk"
+    },
+    {
+      "id": "Z",
+      "no": 2,
+      "ad": "İkinci"
+    }
+  ]
+}

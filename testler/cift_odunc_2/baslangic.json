@@ -1,0 +1,50 @@
+{
+  "ayarlar": {
+    "pil_esigi": 12,
+    "mobil_paket": 2,
+    "ilk_bekleme_sn": 4,
+    "en_fazla_bekleme_sn": 6
+  },
+  "roller": {
+    "LAB": {
+      "en_fazla_ekipman": 2
+    }
+  },
+  "kullanicilar": [
+    {
+      "id": "u",
+      "ad": "Kullanıcı 01",
+      "rol": "LAB"
+    },
+    {
+      "id": "v",
+      "ad": "Kullanıcı 02",
+      "rol": "LAB"
+    }
+  ],
+  "ekipmanlar": [
+    {
+      "id": "K2",
+      "ad": "Deney kartı"
+    }
+  ],
+  "malzemeler": [
+    {
+      "id": "F",
+      "ad": "Filament",
+      "stok": 3
+    }
+  ],
+  "cihazlar": [
+    {
+      "id": "Q2",
+      "no": 2,
+      "ad": "Elektronik"
+    },
+    {
+      "id": "B2",
+      "no": 22,
+      "ad": "Yazılım"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{"komut":"cihaz_durumu","cihaz":"Q2","ag":"MOBIL","pil":100}
+{"komut":"islem","cihaz":"Q2","tur":"TUKET","malzeme":"F","adet":1}
+{"komut":"islem","cihaz":"Q2","tur":"TUKET","malzeme":"F","adet":1}
+{"komut":"islem","cihaz":"Q2","tur":"TUKET","malzeme":"F","adet":1}
+{"komut":"senkron","cihaz":"Q2","yanit_kayip":true}
+{"komut":"sorgu","yer":"Q2"}
+{"komut":"zaman","saniye":3}
+{"komut":"senkron","cihaz":"Q2"}
+{"komut":"zaman","saniye":4}
+{"komut":"senkron","cihaz":"Q2"}
+{"komut":"sorgu","yer":"Q2"}
+{"komut":"senkron","cihaz":"Q2"}
+{"komut":"senkron","cihaz":"B2"}
+{"komut":"sorgu","yer":"B2"}

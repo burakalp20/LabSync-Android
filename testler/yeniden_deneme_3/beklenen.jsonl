@@ -1,0 +1,17 @@
+{"no":1,"komut":"cihaz_durumu","durum":"TAMAM"}
+{"no":2,"komut":"islem","durum":"TAMAM","islem_id":"Q3-1","saat":1}
+{"no":3,"komut":"senkron","durum":"RED","kod":"BAGLANTI_YOK"}
+{"no":4,"komut":"zaman","durum":"TAMAM"}
+{"no":5,"komut":"senkron","durum":"RED","kod":"BAGLANTI_YOK"}
+{"no":6,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":1,"ekipmanlar":{"K3":null},"stok":{"F":1},"bekleyen":["Q3-1"],"sonraki_deneme":12}
+{"no":7,"komut":"kapat","durum":"TAMAM"}
+{"no":8,"komut":"sorgu","durum":"TAMAM","acik":false,"saat":1,"ekipmanlar":{"K3":null},"stok":{"F":1},"bekleyen":["Q3-1"],"sonraki_deneme":0}
+{"no":9,"komut":"ac","durum":"TAMAM"}
+{"no":10,"komut":"cihaz_durumu","durum":"TAMAM"}
+{"no":11,"komut":"senkron","durum":"RED","kod":"PIL_DUSUK"}
+{"no":12,"komut":"cihaz_durumu","durum":"TAMAM"}
+{"no":13,"komut":"senkron","durum":"TAMAM","gonderilen":1,"tekrar":0,"alinan":0,"saat":1,"kalan":0,"sonuclar":[{"islem_id":"Q3-1","durum":"KABUL"}],"degisenler":[]}
+{"no":14,"komut":"islem","durum":"RED","kod":"UYGULAMA_KAPANDI"}
+{"no":15,"komut":"ac","durum":"TAMAM"}
+{"no":16,"komut":"islem","durum":"TAMAM","islem_id":"Q3-2","saat":2}
+{"no":17,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":2,"ekipmanlar":{"K3":null},"stok":{"F":0},"bekleyen":["Q3-2"],"sonraki_deneme":0}

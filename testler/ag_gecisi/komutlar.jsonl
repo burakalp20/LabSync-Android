@@ -1,0 +1,15 @@
+{"komut":"islem","cihaz":"T1","tur":"STOK_EKLE","malzeme":"M1","adet":1}
+{"komut":"islem","cihaz":"T1","tur":"STOK_EKLE","malzeme":"M1","adet":1}
+{"komut":"islem","cihaz":"T1","tur":"STOK_EKLE","malzeme":"M1","adet":1}
+{"komut":"senkron","cihaz":"T1","yanit_kayip":true}
+{"komut":"zaman","saniye":5}
+{"komut":"cihaz_durumu","cihaz":"T1","ag":"MOBIL"}
+{"komut":"senkron","cihaz":"T1"}
+{"komut":"sorgu","yer":"T1"}
+{"komut":"sorgu","yer":"SUNUCU"}
+{"komut":"islem","cihaz":"T1","tur":"TUKET","malzeme":"M1","adet":6}
+{"komut":"kapat","cihaz":"T1"}
+{"komut":"ac","cihaz":"T1"}
+{"komut":"sorgu","yer":"T1"}
+{"komut":"senkron","cihaz":"T1"}
+{"komut":"sorgu","yer":"T1"}

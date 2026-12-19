@@ -1,0 +1,14 @@
+{"komut":"cihaz_durumu","cihaz":"Q5","ag":"YOK","pil":100}
+{"komut":"islem","cihaz":"Q5","tur":"ODUNC","qr":"EKP-K5-28","kullanici":"u"}
+{"komut":"islem","cihaz":"B5","tur":"ODUNC","qr":"EKP-K5-28","kullanici":"v"}
+{"komut":"senkron","cihaz":"B5"}
+{"komut":"sorgu","yer":"B5"}
+{"komut":"cihaz_durumu","cihaz":"Q5","ag":"WIFI","pil":100}
+{"komut":"senkron","cihaz":"Q5"}
+{"komut":"sorgu","yer":"Q5"}
+{"komut":"senkron","cihaz":"B5"}
+{"komut":"sorgu","yer":"B5"}
+{"komut":"islem","cihaz":"B5","tur":"IADE","qr":"EKP-K5-28"}
+{"komut":"senkron","cihaz":"B5"}
+{"komut":"senkron","cihaz":"Q5"}
+{"komut":"sorgu","yer":"Q5"}

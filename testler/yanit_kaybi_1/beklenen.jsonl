@@ -1,0 +1,13 @@
+{"no":1,"komut":"cihaz_durumu","durum":"TAMAM"}
+{"no":2,"komut":"islem","durum":"TAMAM","islem_id":"Q1-1","saat":1}
+{"no":3,"komut":"islem","durum":"TAMAM","islem_id":"Q1-2","saat":2}
+{"no":4,"komut":"senkron","durum":"RED","kod":"YANIT_KAYBI"}
+{"no":5,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":2,"ekipmanlar":{"K1":null},"stok":{"F":0},"bekleyen":["Q1-1","Q1-2"],"sonraki_deneme":3}
+{"no":6,"komut":"zaman","durum":"TAMAM"}
+{"no":7,"komut":"senkron","durum":"RED","kod":"ERKEN_DENEME"}
+{"no":8,"komut":"zaman","durum":"TAMAM"}
+{"no":9,"komut":"senkron","durum":"TAMAM","gonderilen":0,"tekrar":1,"alinan":0,"saat":2,"kalan":1,"sonuclar":[{"islem_id":"Q1-1","durum":"KABUL"}],"degisenler":[]}
+{"no":10,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":2,"ekipmanlar":{"K1":null},"stok":{"F":0},"bekleyen":["Q1-2"],"sonraki_deneme":0}
+{"no":11,"komut":"senkron","durum":"TAMAM","gonderilen":1,"tekrar":0,"alinan":0,"saat":2,"kalan":0,"sonuclar":[{"islem_id":"Q1-2","durum":"KABUL"}],"degisenler":[]}
+{"no":12,"komut":"senkron","durum":"TAMAM","gonderilen":0,"tekrar":0,"alinan":2,"saat":2,"kalan":0,"sonuclar":[],"degisenler":[]}
+{"no":13,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":2,"ekipmanlar":{"K1":null},"stok":{"F":0},"bekleyen":[],"sonraki_deneme":0}

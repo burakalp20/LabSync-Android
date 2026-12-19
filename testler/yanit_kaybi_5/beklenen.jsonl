@@ -1,0 +1,17 @@
+{"no":1,"komut":"cihaz_durumu","durum":"TAMAM"}
+{"no":2,"komut":"islem","durum":"TAMAM","islem_id":"Q5-1","saat":1}
+{"no":3,"komut":"islem","durum":"TAMAM","islem_id":"Q5-2","saat":2}
+{"no":4,"komut":"islem","durum":"TAMAM","islem_id":"Q5-3","saat":3}
+{"no":5,"komut":"islem","durum":"TAMAM","islem_id":"Q5-4","saat":4}
+{"no":6,"komut":"islem","durum":"TAMAM","islem_id":"Q5-5","saat":5}
+{"no":7,"komut":"islem","durum":"TAMAM","islem_id":"Q5-6","saat":6}
+{"no":8,"komut":"senkron","durum":"RED","kod":"YANIT_KAYBI"}
+{"no":9,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":6,"ekipmanlar":{"K5":null},"stok":{"F":0},"bekleyen":["Q5-1","Q5-2","Q5-3","Q5-4","Q5-5","Q5-6"],"sonraki_deneme":7}
+{"no":10,"komut":"zaman","durum":"TAMAM"}
+{"no":11,"komut":"senkron","durum":"RED","kod":"ERKEN_DENEME"}
+{"no":12,"komut":"zaman","durum":"TAMAM"}
+{"no":13,"komut":"senkron","durum":"TAMAM","gonderilen":0,"tekrar":5,"alinan":0,"saat":6,"kalan":1,"sonuclar":[{"islem_id":"Q5-1","durum":"KABUL"},{"islem_id":"Q5-2","durum":"KABUL"},{"islem_id":"Q5-3","durum":"KABUL"},{"islem_id":"Q5-4","durum":"KABUL"},{"islem_id":"Q5-5","durum":"KABUL"}],"degisenler":[]}
+{"no":14,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":6,"ekipmanlar":{"K5":null},"stok":{"F":0},"bekleyen":["Q5-6"],"sonraki_deneme":0}
+{"no":15,"komut":"senkron","durum":"TAMAM","gonderilen":1,"tekrar":0,"alinan":0,"saat":6,"kalan":0,"sonuclar":[{"islem_id":"Q5-6","durum":"KABUL"}],"degisenler":[]}
+{"no":16,"komut":"senkron","durum":"TAMAM","gonderilen":0,"tekrar":0,"alinan":6,"saat":6,"kalan":0,"sonuclar":[],"degisenler":[]}
+{"no":17,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":6,"ekipmanlar":{"K5":null},"stok":{"F":0},"bekleyen":[],"sonraki_deneme":0}

@@ -1,0 +1,17 @@
+{"komut":"cihaz_durumu","cihaz":"Q3","ag":"YOK","pil":12}
+{"komut":"islem","cihaz":"Q3","tur":"TUKET","malzeme":"F","adet":3}
+{"komut":"senkron","cihaz":"Q3"}
+{"komut":"zaman","saniye":5}
+{"komut":"senkron","cihaz":"Q3"}
+{"komut":"sorgu","yer":"Q3"}
+{"komut":"kapat","cihaz":"Q3"}
+{"komut":"sorgu","yer":"Q3"}
+{"komut":"ac","cihaz":"Q3"}
+{"komut":"cihaz_durumu","cihaz":"Q3","ag":"WIFI","pil":12}
+{"komut":"senkron","cihaz":"Q3"}
+{"komut":"cihaz_durumu","cihaz":"Q3","ag":"WIFI","pil":13}
+{"komut":"senkron","cihaz":"Q3"}
+{"komut":"islem","cihaz":"Q3","tur":"TUKET","malzeme":"F","adet":1,"kapanma":true}
+{"komut":"ac","cihaz":"Q3"}
+{"komut":"islem","cihaz":"Q3","tur":"TUKET","malzeme":"F","adet":1}
+{"komut":"sorgu","yer":"Q3"}

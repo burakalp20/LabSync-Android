@@ -1,0 +1,76 @@
+{
+  "ayarlar": {
+    "pil_esigi": 20,
+    "mobil_paket": 2,
+    "ilk_bekleme_sn": 5,
+    "en_fazla_bekleme_sn": 40
+  },
+  "roller": {
+    "OGRENCI": {
+      "en_fazla_ekipman": 2
+    },
+    "ARASTIRMACI": {
+      "en_fazla_ekipman": 4
+    }
+  },
+  "kullanicilar": [
+    {
+      "id": "u1",
+      "ad": "Kullanıcı 01",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u2",
+      "ad": "Kullanıcı 02",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u3",
+      "ad": "Kullanıcı 03",
+      "rol": "ARASTIRMACI"
+    }
+  ],
+  "ekipmanlar": [
+    {
+      "id": "E1",
+      "ad": "STM32 kartı"
+    },
+    {
+      "id": "E2",
+      "ad": "Raspberry Pi"
+    },
+    {
+      "id": "E3",
+      "ad": "VR gözlüğü"
+    }
+  ],
+  "malzemeler": [
+    {
+      "id": "M1",
+      "ad": "PLA filament",
+      "stok": 2
+    },
+    {
+      "id": "M2",
+      "ad": "microSD kart",
+      "stok": 10
+    }
+  ],
+  "cihazlar": [
+    {
+      "id": "T1",
+      "no": 1,
+      "ad": "Gömülü sistemler"
+    },
+    {
+      "id": "T2",
+      "no": 2,
+      "ad": "Robotik"
+    },
+    {
+      "id": "T3",
+      "no": 3,
+      "ad": "Sanal gerçeklik"
+    }
+  ]
+}

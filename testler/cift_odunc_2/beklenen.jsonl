@@ -1,0 +1,14 @@
+{"no":1,"komut":"cihaz_durumu","durum":"TAMAM"}
+{"no":2,"komut":"islem","durum":"TAMAM","islem_id":"Q2-1","saat":1}
+{"no":3,"komut":"islem","durum":"TAMAM","islem_id":"B2-1","saat":1}
+{"no":4,"komut":"senkron","durum":"TAMAM","gonderilen":1,"tekrar":0,"alinan":0,"saat":1,"kalan":0,"sonuclar":[{"islem_id":"B2-1","durum":"KABUL"}],"degisenler":[]}
+{"no":5,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":1,"ekipmanlar":{"K2":"v"},"stok":{"F":3},"bekleyen":[],"sonraki_deneme":0}
+{"no":6,"komut":"cihaz_durumu","durum":"TAMAM"}
+{"no":7,"komut":"senkron","durum":"TAMAM","gonderilen":1,"tekrar":0,"alinan":1,"saat":1,"kalan":0,"sonuclar":[{"islem_id":"Q2-1","durum":"KABUL"}],"degisenler":[{"islem_id":"B2-1","durum":"RED","kod":"ZATEN_ODUNCTE"}]}
+{"no":8,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":1,"ekipmanlar":{"K2":"u"},"stok":{"F":3},"bekleyen":[],"sonraki_deneme":0}
+{"no":9,"komut":"senkron","durum":"TAMAM","gonderilen":0,"tekrar":0,"alinan":1,"saat":1,"kalan":0,"sonuclar":[],"degisenler":[]}
+{"no":10,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":1,"ekipmanlar":{"K2":"u"},"stok":{"F":3},"bekleyen":[],"sonraki_deneme":0}
+{"no":11,"komut":"islem","durum":"TAMAM","islem_id":"B2-2","saat":2}
+{"no":12,"komut":"senkron","durum":"TAMAM","gonderilen":1,"tekrar":0,"alinan":0,"saat":2,"kalan":0,"sonuclar":[{"islem_id":"B2-2","durum":"KABUL"}],"degisenler":[]}
+{"no":13,"komut":"senkron","durum":"TAMAM","gonderilen":0,"tekrar":0,"alinan":1,"saat":2,"kalan":0,"sonuclar":[],"degisenler":[]}
+{"no":14,"komut":"sorgu","durum":"TAMAM","acik":true,"saat":2,"ekipmanlar":{"K2":null},"stok":{"F":3},"bekleyen":[],"sonraki_deneme":0}
